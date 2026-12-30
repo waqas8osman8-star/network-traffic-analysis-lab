@@ -1,8 +1,8 @@
 # Network Traffic Analysis Lab
 
-I built this in my own VMware lab on a NAT network. Windows VM 192.168.110.129, Ubuntu VM 192.168.110.128. I captured traffic with Wireshark on the Windows VM, generated each type of traffic myself, then filtered and read the packets. AI helped me plan the lab and write it up, I ran every command and took every screenshot myself.
+I built this in my own VMware lab on a NAT network. Windows VM 192.168.110.129, Ubuntu VM 192.168.110.128. I captured traffic with Wireshark on the Windows VM, generated each type of traffic myself, then filtered and read the packets. 
 
-Evidence doc: https://docs.google.com/document/d/1wdc3hIVkGC_T7Z4ENGQ-Nxr4zcSp8hkDC45KBA3LFhQ/edit
+
 
 ## What I did, screenshot by screenshot
 
